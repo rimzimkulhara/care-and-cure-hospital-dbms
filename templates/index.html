@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Care and Cure Hospital</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f4f7f8;
+            text-align: center;
+        }
+        .container {
+            background: white;
+            padding: 20px;
+            margin: 50px auto;
+            width: 350px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        input, button {
+            width: 90%;
+            padding: 10px;
+            margin: 8px;
+        }
+        button {
+            background-color: #007BFF;
+            color: white;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Care and Cure Hospital</h2>
+
+    <form action="/submit" method="POST">
+        <input type="text" name="name" placeholder="Name"><br>
+        <input type="number" name="age" placeholder="Age"><br>
+        <input type="text" name="gender" placeholder="Gender"><br>
+        <input type="text" name="disease" placeholder="Disease"><br>
+        <input type="text" name="contact" placeholder="Contact"><br>
+
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
+</body>
+</html>
